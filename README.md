@@ -92,12 +92,17 @@ whitebelt/
 
 ## 📸 Screenshots
 
-> _Add screenshots after running the app:_
+### 1. Wallet connection — Freighter approval
 
-- `docs/01-connect.png` — initial state, before connecting
-- `docs/02-balance.png` — wallet connected, balance displayed
-- `docs/03-send.png` — send form filled in
-- `docs/04-success.png` — successful transaction with hash + explorer link
+When the user clicks **Connect Wallet**, Freighter pops up asking the user to confirm the connection request from the dApp. The app verifies the wallet is on **Testnet** before continuing.
+
+![Wallet connection — Freighter approval prompt](docs/screenshots/01-wallet-confirm.png)
+
+### 2. Transaction successful — XLM payment confirmed
+
+After signing and submitting an XLM payment, the dApp displays a **success state** with the transaction hash and a direct link to view it on **Stellar Expert**.
+
+![Transaction successful with hash and explorer link](docs/screenshots/02-transaction-success.jpeg)
 
 ---
 
@@ -112,11 +117,6 @@ whitebelt/
 - [x] Public GitHub repo + README
 - [x] Screenshots added (`docs/screenshots/`)
 
----
-
-## 📜 License
-
-MIT © Nikkunj
 ---
 
 ## 📜 License
