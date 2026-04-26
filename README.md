@@ -110,8 +110,13 @@ whitebelt/
 - [x] XLM transaction on testnet
 - [x] Success / failure feedback with tx hash + explorer link
 - [x] Public GitHub repo + README
-- [ ] Screenshots added (run locally + capture)
+- [x] Screenshots added (`docs/screenshots/`)
 
+---
+
+## 📜 License
+
+MIT © Nikkunj
 ---
 
 ## 📜 License
